@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration Form</title>
+<style>
+bode{
+font-family:Arial;
+background color:#f4f4f3;
+display:flex;
+justify-content:center;
+align-item:center;
+height:100vh;
+margin:0;
+}
+.registration-form{
+background-color:pink;
+padding:20px;
+border-radius:8px;
+box-shadow:0010px rgba(0,0,0,0,1);
+widht:300px;
+}
+.registration-formh2{
+margin-bottom:20px;
+font-size:20px;
+color:#333;
+}
+.form-group{
+margin bottom:15px;
+}
+.form-group label{
+display:block;
+margin-bottom:5px;
+color:#555;
+}
+.form-group input,form-group select{
+width:100%;
+padding:8px;
+border:1px solid#ddd;
+border-radius:10px;
+}
+.form-group button{
+width:100%;
+padding:10px;
+background-color:#28a745;
+boarder:none;
+border-radius:4px;
+color:#fff;
+font-size:16px;
+cursor.pointer;
+}
+</style>
+</head>
+<body>
+<div class="registration-form">
+<h2>Event Registration </h2>
+<form action="/submit"method="post">
+<div class="form-group">
+<label input="name">Fullname</lable>
+<input type="text"id="name"name="name"required>
+</div>
+<div class="form-group">
+<label input="email">email</lable>
+<input type="email" id="email" name="email" required>
+</div>
+<div class="form-group">
+<label input="ph.number">phone number</lable>
+<input type="text" id="ph.number" name="phone number" required>
+</div>
+<div class="form-group">
+<label input="event">event</lable>
+<select id="event" name="event" required>
+<option value="">select Event</option>
+<option value="event1">paper presentation</option>
+<option value="event1">poster presentation</option>
+<option value="event1">project presentation</option>
+</select>
+</div>
+<div class="form-group">
+<button type="submit">Registration</button>
+</div>
+</form>
+</div></body>
+</html>
+
+
+
